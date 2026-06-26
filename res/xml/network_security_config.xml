@@ -2,7 +2,7 @@
 <network-security-config>
     <base-config cleartextTrafficPermitted="false"/>
     <domain-config>
-        <domain includeSubdomains="true">releases.grapheneos.org</domain>
+        <domain includeSubdomains="true">releases.guardtalk.io</domain>
         <!-- expiration is updated monthly to be approximately 3 months ahead -->
         <pin-set expiration="2026-08-01">
             <!-- ISRG Root X1 -->
